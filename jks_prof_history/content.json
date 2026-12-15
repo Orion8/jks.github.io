@@ -3,12 +3,12 @@
     "github": "https://github.com/Orion8",
     "name": "Keeseok Jeong",
     "role": {
-      "ko": "AI 도구로 창작을 넓혀가는 크리에이터",
-      "en": "Creator exploring with AI tools"
+      "ko": "게임·XR 개발자",
+      "en": "Game & XR Developer"
     },
     "summary": {
-      "ko": "게임과 인터랙티브한 세계를 만들어 온 경험을 바탕으로, 이제는 AI 도구를 활용하는 크리에이터로 나아가고 있습니다. AI 도구의 도움으로 여러 프로젝트를 동시에 진행하며, 오래 품었던 아이디어와 일상의 호기심을 창작으로 옮기고 있습니다.",
-      "en": "After years of building games and interactive worlds, I’m growing into a creator who works with AI tools. With their help, I’m bringing long-held ideas and everyday curiosities to life across multiple projects in parallel."
+      "ko": "게임과 가상 세계를 만들어 온 경험을 바탕으로, 이제는 AI 도구의 도움을 받아 여러 프로젝트를 동시에 진행하고 있습니다. 오래전부터 구상해 온 게임도 만들고, 일상의 작은 불편을 덜어 줄 앱도 개발하고 있습니다.",
+      "en": "After years of building games and virtual worlds, I now use AI tools to work on several projects in parallel, from games I’ve long wanted to make to apps that make everyday tasks easier."
     },
     "email": "jeong.keeseok@gmail.com",
     "linkedin": "https://www.linkedin.com/in/keeseok-jeong",
@@ -93,8 +93,8 @@
         "en": "San Francisco, California"
       },
       "description": {
-        "ko": "PlayStation 낚시 게임에서 낚싯줄과 물, 보트와 물고기가 움직이는 세계를 구현했습니다.",
-        "en": "Built the world of a PlayStation fishing game: fishing lines, water, boats, and fish behavior."
+        "ko": "PlayStation 낚시 게임을 개발하고 아케이드 레이싱 게임을 Windows 95로 이식했습니다.",
+        "en": "I worked on a PlayStation fishing game and helped port an arcade racing game to Windows 95."
       },
       "projects": [
         "Black Bass with Blue Marlin · PlayStation",
@@ -125,15 +125,15 @@
               "en": "Implemented rod bending and vibration, fishing-line physics, and boat controls and dynamics. Used 3D vector-based marlin behavior to produce realistic fishing-line tension."
             },
             {
-              "ko": "호수 지형 생성, 수면 반사, 환경 밉매핑, 수중과 하늘 배경, 카메라 제어 및 애니메이션을 구현했습니다.",
-              "en": "Built lake geometry generation, water reflections, environment mipmapping, underwater and sky backgrounds, and camera control and animation."
+              "ko": "수면 반사와 환경 밉매핑, 수중과 하늘 배경을 구현하고 카메라 제어와 애니메이션을 개발했습니다.",
+              "en": "Implemented water reflections, environment mipmapping, underwater and sky backgrounds, and camera controls and animation."
             },
             {
-              "ko": "인게임 캐릭터 애니메이션 도구, 충돌 검사, FMV 재생과 HUD 구현.",
+              "ko": "게임 캐릭터 애니메이션 제작 도구를 개발하고 충돌 검사, FMV 재생, HUD를 구현했습니다.",
               "en": "Developed an in-game character animation tool, collision detection, FMV playback, and HUD systems."
             },
             {
-              "ko": "낚시 포인트 제작, 호수 지형 생성, 바다 낚시 레벨 데이터 제작을 돕는 도구를 만들었습니다.",
+              "ko": "낚시 포인트 배치, 호수 지형 생성, 바다낚시 레벨 데이터 제작에 쓰이는 도구를 개발했습니다.",
               "en": "Built tools for creating fishing points, generating lake geometry, and producing ocean fishing level data."
             }
           ],
@@ -186,8 +186,8 @@
         "en": "Redwood City, California"
       },
       "description": {
-        "ko": "PlayStation과 PS2에서 전차·차량·화염·파괴 시스템을 다루며 콘솔 게임을 개발했습니다.",
-        "en": "Developed console games for PlayStation and PS2, working on tanks, vehicles, fire, and destruction."
+        "ko": "PlayStation, PlayStation 2, GameCube에서 차량 물리와 환경 파괴 효과를 비롯한 게임 시스템을 개발했습니다.",
+        "en": "I developed gameplay systems for PlayStation, PlayStation 2, and GameCube, including vehicle physics and destructible environments."
       },
       "projects": [
         "BattleTanx: Global Assault · PlayStation",
@@ -244,6 +244,17 @@
           ],
           "references": [
             {
+              "url": "https://www.youtube.com/watch?v=hsXGZm5rOlc",
+              "publisher": "Kawaii Games · YouTube",
+              "label": {
+                "ko": "PlayStation 플레이 영상",
+                "en": "PlayStation gameplay video"
+              },
+              "kind": "video",
+              "checkedAt": "2026-11-16",
+              "evidence": "https://gamefaqs.gamespot.com/ps/196735-battletanx-global-assault/videos/1343200"
+            },
+            {
               "url": "https://www.mobygames.com/game/3669/battletanx-global-assault/credits/playstation/",
               "publisher": "MobyGames",
               "label": {
@@ -264,17 +275,6 @@
               "kind": "page",
               "checkedAt": "2026-11-19",
               "thumbnail": "./assets/projects/battletanx-psx-data-center-website.jpg"
-            },
-            {
-              "url": "https://www.youtube.com/watch?v=hsXGZm5rOlc",
-              "publisher": "Kawaii Games · YouTube",
-              "label": {
-                "ko": "PlayStation 플레이 영상",
-                "en": "PlayStation gameplay video"
-              },
-              "kind": "video",
-              "checkedAt": "2026-11-16",
-              "evidence": "https://gamefaqs.gamespot.com/ps/196735-battletanx-global-assault/videos/1343200"
             }
           ],
           "summary": {
@@ -295,8 +295,8 @@
               "en": "Reduced polygon counts on damaged buildings and wrote PS2 assembly for the 128-bit operations needed by building floor bitmasks."
             },
             {
-              "ko": "화재가 점화되고 번지다가 소진되는 동작과 데이터 기반 화재 동작을 구현했습니다. 그을음 효과도 작업했습니다.",
-              "en": "Implemented ignition, spreading, burnout, and data-driven fire behavior. Also worked on scorch effects."
+              "ko": "데이터를 바탕으로 불이 붙고 번지다가 꺼지는 과정을 구현하고 그을음 효과를 더했습니다.",
+              "en": "Built a data-driven system for fire ignition, spread, and burnout, and worked on scorch effects."
             }
           ],
           "summary": {
@@ -339,11 +339,21 @@
               "en": "Implemented a video-based user interface."
             },
             {
-              "ko": "다국어 현지화를 작업했습니다.",
+              "ko": "여러 언어로 게임을 현지화했습니다.",
               "en": "Worked on multilingual localization."
             }
           ],
           "references": [
+            {
+              "url": "https://www.youtube.com/watch?v=Ow54aiObpYU",
+              "publisher": "10min Gameplay · YouTube",
+              "label": {
+                "ko": "PlayStation 플레이 영상",
+                "en": "PlayStation gameplay video"
+              },
+              "kind": "video",
+              "checkedAt": "2026-11-16"
+            },
             {
               "url": "https://www.mobygames.com/game/233465/world-destruction-league-thunder-tanks/credits/playstation/",
               "publisher": "MobyGames",
@@ -365,21 +375,11 @@
               "kind": "page",
               "checkedAt": "2026-11-16",
               "thumbnail": "./assets/projects/wdl-thunder-tank-the-playstation-museum-website.jpg"
-            },
-            {
-              "url": "https://www.youtube.com/watch?v=Ow54aiObpYU",
-              "publisher": "10min Gameplay · YouTube",
-              "label": {
-                "ko": "PlayStation 플레이 영상",
-                "en": "PlayStation gameplay video"
-              },
-              "kind": "video",
-              "checkedAt": "2026-11-16"
             }
           ],
           "summary": {
-            "ko": "전차 전투를 중심으로 한 PlayStation 액션 게임입니다.",
-            "en": "A PlayStation action game focused on tank combat."
+            "ko": "다양한 특수 무기를 사용해 전차전을 벌이는 PlayStation 액션 게임입니다.",
+            "en": "A PlayStation action game featuring tank combat with a variety of special weapons."
           }
         },
         {
@@ -423,7 +423,7 @@
       },
       "description": {
         "ko": "여러 팀을 관리하며 각 팀의 일정과 이슈를 조율하고 개발 방향을 맞췄습니다.",
-        "en": "Managed multiple teams, coordinating their schedules and issues and aligning them on the development direction."
+        "en": "I managed several teams, coordinated schedules, helped resolve issues, and kept the teams aligned on development goals."
       },
       "projects": [
         "Tantra V2 · PC MMORPG"
@@ -458,16 +458,16 @@
           "title": "Tantra V2 · PC MMORPG",
           "details": [
             {
-              "ko": "서버 문제를 해결하기 위해 관련 담당자들과 지속적으로 논의하고, 해결 작업이 진행될 수 있도록 지원했습니다.",
-              "en": "Held ongoing discussions with the people involved in resolving server issues and supported progress on the work."
+              "ko": "서버 문제를 담당자들과 꾸준히 논의하며 해결을 도왔습니다.",
+              "en": "Stayed in regular contact with the people involved to help resolve server issues."
             },
             {
-              "ko": "기획자들과 기존 기획의 문제를 검토하며 해결 방향을 논의하고, 새 버전에 필요한 방향 전환을 도왔습니다.",
-              "en": "Worked with designers to review design issues, discuss ways to resolve them, and help adjust the direction for the new version."
+              "ko": "기획자들과 기존 기획의 문제점을 검토하고 새 버전의 개발 방향을 조정하는 데 기여했습니다.",
+              "en": "Reviewed design issues with the game designers and helped refine the direction of the new version."
             },
             {
-              "ko": "새 버전을 위한 전체 작업 일정을 수립·조율하고 아트·기획·개발·QA 간의 작업을 맞춰 Tantra V2 출시까지 진행했습니다.",
-              "en": "Planned and coordinated the overall schedule for the new version, aligning work across art, design, engineering, and QA through the release of Tantra V2."
+              "ko": "전체 일정을 수립하고 아트·기획·개발·QA 팀의 작업을 조율해 Tantra V2를 출시했습니다.",
+              "en": "Planned the release schedule and coordinated art, design, engineering, and QA through the launch of Tantra V2."
             },
             {
               "ko": "프로젝트 우선순위를 관리하고 필요한 인력 채용을 진행했습니다.",
@@ -538,11 +538,11 @@
         "en": "Seoul, Korea"
       },
       "description": {
-        "ko": "온라인 격투 게임 Round 2에서 엔지니어링 팀을 이끌고 액션과 물리 시스템을 구현했습니다.",
-        "en": "Led an engineering team and built action and physics systems for the online fighting game Round 2."
+        "ko": "온라인 격투 게임 개발팀을 이끌며 일정과 업무 우선순위를 관리했습니다.",
+        "en": "I led the engineering team for an online fighting game and managed the development schedule and priorities."
       },
       "projects": [
-        "Round 2 · 온라인 액션 / Online action"
+        "Round 2 · Online Action"
       ],
       "details": [
         {
@@ -563,15 +563,15 @@
       "work": [
         {
           "id": "round-2",
-          "title": "Round 2 · 온라인 액션 / Online action",
+          "title": "Round 2 · Online Action",
           "details": [
             {
-              "ko": "캐릭터 액션 상태와 공격 충돌, Open Dynamics Engine 기반 아이템·오브젝트 동역학 구현.",
-              "en": "Developed character action states, attack collisions, and item/object dynamics using Open Dynamics Engine."
+              "ko": "캐릭터의 행동 상태와 공격 충돌 판정을 구현하고, Open Dynamics Engine으로 아이템과 오브젝트의 움직임을 시뮬레이션했습니다.",
+              "en": "Implemented character action states and attack collision detection, and simulated item and object dynamics with the Open Dynamics Engine."
             },
             {
-              "ko": "삼각형을 세분화하고 조각별 물리를 적용하는 자동 파편화 시스템을 구현했습니다. 개발팀을 이끌고 일정과 업무 우선순위를 관리했습니다.",
-              "en": "Built automatic object fragmentation through triangle subdivision and per-piece dynamics. Led the engineering team and managed schedules and task priorities."
+              "ko": "오브젝트를 구성하는 삼각형을 세분화하고 조각마다 물리 법칙을 적용하는 자동 파편화 시스템을 개발했습니다.",
+              "en": "Built an automatic fragmentation system using triangle subdivision and per-piece physics."
             }
           ],
           "references": [
@@ -590,7 +590,8 @@
           "summary": {
             "ko": "캐릭터 간 대전과 물리 효과를 결합한 온라인 격투 게임입니다.",
             "en": "An online fighting game with character combat and physics effects."
-          }
+          },
+          "titleKo": "Round 2 · 온라인 액션"
         }
       ]
     },
@@ -610,8 +611,8 @@
         "en": "Seoul, Korea"
       },
       "description": {
-        "ko": "Unreal Engine 3 기반 리듬 게임 Mstar에서 클라이언트 3개 팀을 이끌고 캐릭터·물리·네트워크 시스템을 개발했습니다.",
-        "en": "Directed three client teams for Mstar, an Unreal Engine 3 rhythm game, and developed character, physics, and network systems."
+        "ko": "온라인 리듬 게임의 클라이언트 개발을 이끌고 Unity로 의상 디자인 시스템과 웹 게임 프로토타입을 개발했습니다.",
+        "en": "I led client development for an online rhythm game and worked on a clothing design system and a web game prototype in Unity."
       },
       "projects": [
         "Mstar · PC / Unreal Engine 3",
@@ -648,12 +649,12 @@
               "en": "Directed three client development teams and managed team structure, schedules, task priorities, and source branches for milestones and patches."
             },
             {
-              "ko": "무대 액션용 캐릭터 상태, PhysX 강체 기반 의상·머리카락·액세서리 움직임 구현.",
-              "en": "Developed character states for stage actions and cloth, hair, and accessory movement using PhysX rigid bodies."
+              "ko": "무대 위 캐릭터의 행동 상태를 구현하고, PhysX 강체로 의상과 머리카락, 액세서리의 움직임을 표현했습니다.",
+              "en": "Developed character states for stage actions and simulated the movement of clothing, hair, and accessories using PhysX rigid bodies."
             },
             {
-              "ko": "플레이어 입력의 런타임 네트워크 동기화와 성능 프로파일링·병목 최적화.",
-              "en": "Managed runtime network synchronization of player inputs and profiled performance to identify optimization bottlenecks."
+              "ko": "플레이어 입력을 네트워크로 실시간 동기화하고, 성능을 분석해 병목 구간을 최적화했습니다.",
+              "en": "Synchronized player input over the network in real time and used profiling to identify and resolve performance bottlenecks."
             }
           ],
           "references": [
@@ -817,8 +818,8 @@
         "en": "Seoul, Korea"
       },
       "description": {
-        "ko": "Unity 기반 iOS 인디 게임과 모바일 장치 실험을 진행했습니다.",
-        "en": "Developed Unity-based iOS indie games and explored mobile-device capabilities."
+        "ko": "Unity로 iOS 인디 게임과 Android 프로토타입을 만들고 모바일 기기의 센서 활용법을 연구했습니다.",
+        "en": "I built indie games for iOS and a prototype for Android in Unity, and explored how to use mobile device sensors."
       },
       "projects": [
         "InvaderZ · iOS",
@@ -862,8 +863,8 @@
           "title": "BBBomb · iOS",
           "details": [
             {
-              "ko": "BBBomb: 게임플레이 설계와 전체 게임플레이 기능 구현.",
-              "en": "BBBomb: designed gameplay and implemented all gameplay functionality."
+              "ko": "게임플레이를 설계하고 관련 기능을 모두 구현했습니다.",
+              "en": "Designed the gameplay and implemented all gameplay features."
             }
           ],
           "references": [
@@ -879,8 +880,8 @@
             }
           ],
           "summary": {
-            "ko": "Unity로 만든 iOS용 2D 캐주얼 게임으로, iPhone 4에서 플레이 테스트를 진행했습니다.",
-            "en": "A 2D casual game for iOS built with Unity and playtested on an iPhone 4."
+            "ko": "Unity로 만든 iOS용 2D 캐주얼 게임입니다.",
+            "en": "A 2D casual game for iOS built with Unity."
           }
         },
         {
@@ -888,7 +889,7 @@
           "title": "Mobile device research · Unity",
           "details": [
             {
-              "ko": "iPhone 4 자이로 입력 기반 카메라 제어, 물고기 군집 행동과 수중 코스틱 조명 연구.",
+              "ko": "iPhone 4의 자이로스코프로 카메라를 제어하는 방법과 물고기의 군집 행동, 수중 코스틱 조명을 연구했습니다.",
               "en": "Explored iPhone 4 gyroscope camera controls, fish schooling, and underwater caustic lighting."
             }
           ],
@@ -955,8 +956,8 @@
         "en": "Seoul, Korea"
       },
       "description": {
-        "ko": "농장 경영과 전투가 결합된 Knightly Adventure에서 캐릭터와 전투 시스템을 설계·구현했습니다.",
-        "en": "Designed and implemented character and combat systems for Knightly Adventure, combining farm management with action RPG gameplay."
+        "ko": "여러 플랫폼에서 즐길 수 있는 소셜 게임의 기술 방향을 이끌고 직접 개발에도 참여했습니다.",
+        "en": "I combined technical direction with hands-on engineering for a multiplatform social game."
       },
       "projects": [
         "Knightly Adventure · iOS / Android / Facebook"
@@ -988,30 +989,19 @@
           "title": "Knightly Adventure · iOS / Android / Facebook",
           "details": [
             {
-              "ko": "플레이어·NPC 행동과 전투, 근접 검·화살·유도 마법탄 무기 시스템 구현.",
-              "en": "Built player and NPC behavior, combat, and melee swords, projectile arrows, and homing magic weapons."
+              "ko": "플레이어와 NPC의 행동 및 전투를 구현하고 근접 공격용 검, 화살, 유도 마법탄을 사용하는 무기 시스템을 개발했습니다.",
+              "en": "Implemented player and NPC behavior, combat, and weapon systems for swords, arrows, and homing magic projectiles."
             },
             {
-              "ko": "아트 요구에 따른 셰이더 개선, 연·새 같은 동적 환경 오브젝트 구현.",
+              "ko": "아트 팀의 요구에 맞춰 셰이더를 개선하고 연과 새처럼 움직이는 환경 오브젝트를 구현했습니다.",
               "en": "Updated shaders for art requirements and developed dynamic environmental objects such as kites and birds."
             },
             {
-              "ko": "멀티플랫폼 빌드용 단일 프로젝트 버전 관리와 광고·분석 플러그인 통합.",
+              "ko": "여러 플랫폼용 빌드를 하나의 프로젝트로 관리하고 광고 및 분석 플러그인을 통합했습니다.",
               "en": "Managed a single version-controlled project for multiple platforms and integrated advertising and analytics plugins."
             }
           ],
           "references": [
-            {
-              "url": "https://www.pocketgamer.com/knightly-adventure/cross-platform-harvesting-building-and-questing-comes-to-ios-and-facebook-with-k/",
-              "publisher": "Pocket Gamer",
-              "label": {
-                "ko": "출시 기사",
-                "en": "Launch coverage"
-              },
-              "kind": "page",
-              "checkedAt": "2026-11-16",
-              "thumbnail": "./assets/projects/knightly-adventure-pocket-gamer-website.jpg"
-            },
             {
               "url": "https://www.youtube.com/watch?v=PnF1UEr0q-U",
               "publisher": "YouTube",
@@ -1033,25 +1023,36 @@
               "checkedAt": "2026-11-20"
             },
             {
+              "url": "https://www.youtube.com/watch?v=_tE_EmFa7Vs",
+              "publisher": "YouTube",
+              "label": {
+                "ko": "주요 기능을 소개하는 퀘스트 예고편",
+                "en": "Quests trailer featuring key gameplay mechanics"
+              },
+              "kind": "video",
+              "checkedAt": "2026-11-29"
+            },
+            {
+              "url": "https://www.pocketgamer.com/knightly-adventure/cross-platform-harvesting-building-and-questing-comes-to-ios-and-facebook-with-k/",
+              "publisher": "Pocket Gamer",
+              "label": {
+                "ko": "출시 기사",
+                "en": "Launch coverage"
+              },
+              "kind": "page",
+              "checkedAt": "2026-11-16",
+              "thumbnail": "./assets/projects/knightly-adventure-pocket-gamer-website.jpg"
+            },
+            {
               "url": "https://www.gamespot.com/games/knightly-adventure/",
               "publisher": "GameSpot",
               "label": {
-                "ko": "여러 기기에서 플레이할 수 있는 소셜 액션 RPG",
-                "en": "Knightly Adventure is a social action roleplaying game that can be played across multiple devices."
+                "ko": "게임 소개",
+                "en": "Game overview"
               },
               "kind": "page",
               "checkedAt": "2026-11-29",
               "thumbnail": "./assets/projects/knightly-adventure-gamespot-website.jpg"
-            },
-            {
-              "url": "https://www.youtube.com/watch?v=_tE_EmFa7Vs",
-              "publisher": "YouTube",
-              "label": {
-                "ko": "퀘스트 트레일러 — Knightly Adventure의 주요 기능을 일부 소개합니다.",
-                "en": "Quests trailer — some of the main features packed in Knightly Adventure."
-              },
-              "kind": "video",
-              "checkedAt": "2026-11-29"
             }
           ],
           "summary": {
@@ -1077,8 +1078,8 @@
         "en": "Seoul, Korea"
       },
       "description": {
-        "ko": "Tower of God 액션 RPG의 실시간 전투 시스템을 위한 소프트웨어 구조를 설계하고 구현했습니다. 행동 트리를 활용해 캐릭터 행동을 구현했습니다.",
-        "en": "Designed and implemented the software architecture for the real-time combat system in the Tower of God action RPG. Implemented character behavior using behavior trees."
+        "ko": "모바일 액션 RPG의 실시간 전투 시스템 개발을 맡았습니다.",
+        "en": "I worked on the real-time combat system for a mobile action RPG."
       },
       "projects": [
         "Tower of God · Android / Unity"
@@ -1112,38 +1113,27 @@
           "title": "Tower of God · Android / Unity",
           "details": [
             {
-              "ko": "행동 트리(Behavior Tree)를 활용해 플레이어 캐릭터와 NPC의 움직임·행동을 제어하는 캐릭터 AI를 구현했습니다.",
-              "en": "Implemented character AI using behavior trees to control player character and NPC movement and behavior."
+              "ko": "실시간 전투 시스템의 소프트웨어 구조를 설계했습니다. 이동, 피격, 타기팅, 캐릭터 유형별 피해 계산, 콤보와 스킬 쿨타임을 구현하고 보스전과 PvP를 지원하도록 만들었습니다.",
+              "en": "Designed the software architecture for real-time combat. Implemented movement, hit reactions, targeting, character-specific damage calculations, combos, skill cooldowns, boss battles, and PvP."
             },
             {
-              "ko": "전투 데이터와 실행 로직을 분리하는 데이터 중심 설계를 적용했습니다. 기획자가 각종 전투 변수를 용도별로 분류된 테이블에 추가·조정하면, 코드 수정 없이 해당 설정이 전투에 반영되도록 구성했습니다.",
-              "en": "Applied a data-driven design that separated combat data from runtime logic. Organized combat parameters into categorized tables so game designers could add and adjust values and have them reflected in combat without modifying code."
+              "ko": "전투 데이터와 실행 로직을 분리하고 스킬, 캐릭터, 몬스터, 레벨별로 데이터 테이블을 설계했습니다. 기획자가 테이블에서 전투 변수를 추가하거나 조정하면 코드 수정 없이 게임에 반영되도록 했습니다.",
+              "en": "Separated combat data from runtime logic and designed tables for skills, characters, monsters, and levels. Game designers could add or adjust combat parameters in these tables without changing code."
             },
             {
-              "ko": "실시간 전투 시스템의 소프트웨어 구조를 설계하고, 이동·피격·타기팅·캐릭터 유형별 피해 계산·콤보·스킬 쿨타임·보스전·PvP 구현.",
-              "en": "Designed the software architecture for real-time combat and built movement, hit reactions, targeting, character-dependent damage, combos, skill cooldowns, boss battles, and PvP."
+              "ko": "행동 트리(Behavior Tree)를 활용해 플레이어 캐릭터와 NPC의 움직임과 행동을 제어하는 AI를 구현했습니다.",
+              "en": "Implemented character AI with behavior trees to control movement and actions for player characters and NPCs."
             },
             {
-              "ko": "전투 전 컷신과 적 스폰을 구현했습니다. 웨이브 스포너, 트리거, 목표 추적을 갖춘 미션 시스템과 공격 거리와 피해 범위를 지원하는 근접, 발사체, 기절, 패시브 스킬을 개발했습니다. 스킬, 캐릭터, 몬스터, 레벨의 데이터 테이블을 설계했습니다.",
-              "en": "Built pre-battle cutscenes and enemy spawning. Developed wave spawning, triggers, and goal tracking for missions, plus melee, projectile, stun, and passive skills with attack distance and damage range. Designed data tables for skills, characters, monsters, and levels."
+              "ko": "전투 전 컷신과 적 생성을 구현하고, 웨이브 스포너와 트리거, 목표 추적 기능을 갖춘 미션 시스템을 개발했습니다. 근접, 발사체, 기절, 패시브 스킬에 공격 거리와 피해 범위를 설정할 수 있도록 했습니다.",
+              "en": "Built pre-battle cutscenes, enemy spawning, and a mission system with wave spawners, triggers, and objective tracking. Developed melee, projectile, stun, and passive skills with configurable attack and damage ranges."
             },
             {
-              "ko": "Unity Mecanim을 활용한 캐릭터 간 애니메이션 리타기팅 적용.",
+              "ko": "Unity Mecanim으로 캐릭터 간 애니메이션 리타기팅을 적용했습니다.",
               "en": "Implemented animation retargeting across characters with Unity Mecanim."
             }
           ],
           "references": [
-            {
-              "url": "https://navercorp.com/media/pressReleasesDetail?seq=29265",
-              "publisher": "NAVER",
-              "label": {
-                "ko": "공식 보도자료",
-                "en": "Official press release"
-              },
-              "kind": "page",
-              "checkedAt": "2026-11-16",
-              "thumbnail": "./assets/projects/tower-of-god-naver-website.jpg"
-            },
             {
               "url": "https://www.youtube.com/watch?v=I8TjOyoeDa4",
               "publisher": "YouTube",
@@ -1173,11 +1163,22 @@
               },
               "kind": "video",
               "checkedAt": "2026-11-29"
+            },
+            {
+              "url": "https://navercorp.com/media/pressReleasesDetail?seq=29265",
+              "publisher": "NAVER",
+              "label": {
+                "ko": "공식 보도자료",
+                "en": "Official press release"
+              },
+              "kind": "page",
+              "checkedAt": "2026-11-16",
+              "thumbnail": "./assets/projects/tower-of-god-naver-website.jpg"
             }
           ],
           "summary": {
-            "ko": "네이버 웹툰 《신의 탑》을 원작으로 한 모바일 액션 RPG입니다. 실시간 전투에는 보스전과 PvP가 포함됩니다.",
-            "en": "A mobile action RPG based on the NAVER WEBTOON Tower of God, featuring real-time combat, boss battles, and PvP."
+            "ko": "네이버 웹툰 《신의 탑》을 원작으로 한 모바일 액션 RPG입니다.",
+            "en": "A mobile action RPG based on the NAVER WEBTOON series Tower of God."
           }
         }
       ]
@@ -1198,8 +1199,8 @@
         "en": "Seoul, Korea"
       },
       "description": {
-        "ko": "Android·Google Daydream·Oculus에서 편집 가능한 가상 공간과 음악에 반응하는 VR 프로토타입을 만들었습니다.",
-        "en": "Built editable virtual spaces and music-reactive VR prototypes for Android, Google Daydream, and Oculus."
+        "ko": "Android, Google Daydream, Oculus에서 카메라 영상과 음악을 활용한 가상 공간을 실험했습니다.",
+        "en": "I explored how live video and music could shape virtual environments across Android, Google Daydream, and Oculus."
       },
       "projects": [
         "Augmented Virtuality Prototype · Android",
@@ -1241,13 +1242,13 @@
           "title": "Virtual Reality Prototype · Google Daydream",
           "details": [
             {
-              "ko": "Google Daydream용으로 런타임 편집 가능한 콘서트 무대와 배경 스크린 셰이더를 구현하고, 음악 신호 세기에 따라 오브젝트가 움직이거나 크기가 바뀌도록 만들었습니다.",
-              "en": "For Google Daydream, built a runtime-editable concert stage and background-screen shader, with objects that move or scale with audio signal strength."
+              "ko": "실행 중에 무대를 편집하는 기능과 배경 스크린 셰이더를 개발했습니다. 음량에 따라 무대 오브젝트가 움직이거나 크기가 바뀌도록 구현했습니다.",
+              "en": "Built a runtime stage editor and a shader for the backdrop. Used audio levels to drive the movement and scale of stage objects."
             }
           ],
           "summary": {
-            "ko": "공연 중 무대를 편집할 수 있고, 음량에 따라 무대 오브젝트가 반응하는 Google Daydream 프로토타입입니다.",
-            "en": "A Google Daydream prototype with a concert stage that can be edited at runtime and objects that respond to audio levels."
+            "ko": "음악에 맞춰 무대가 변화하는 가상 콘서트 프로토타입입니다.",
+            "en": "A virtual concert prototype in which the stage changes with the music."
           }
         },
         {
@@ -1255,13 +1256,13 @@
           "title": "Virtual Reality Prototype · Oculus",
           "details": [
             {
-              "ko": "Oculus용 오디오 액션 시스템에서 음악에 반응하는 조명, 파티클, 스포트라이트와 오브젝트 크기 변화를 구현했습니다.",
-              "en": "For Oculus, implemented an audio action system with audio-reactive lighting, particles, spotlights, and object scaling."
+              "ko": "오디오 신호에 따라 조명과 스포트라이트, 파티클 효과, 오브젝트 크기를 제어하는 시스템을 구현했습니다.",
+              "en": "Built a system that uses audio signals to control lighting, spotlights, particle effects, and object scale."
             }
           ],
           "summary": {
-            "ko": "오디오에 반응해 조명과 파티클이 바뀌는 Oculus VR 프로토타입입니다.",
-            "en": "An Oculus VR prototype featuring lights and particles that react to audio."
+            "ko": "음악을 빛과 움직임으로 표현하는 가상현실 프로토타입입니다.",
+            "en": "A VR prototype that translates music into light and motion."
           }
         }
       ]
@@ -1282,8 +1283,8 @@
         "en": "Seoul, Korea"
       },
       "description": {
-        "ko": "Crear를 통해 출시된 캐주얼 점프 게임 PoingPoing에서 캐릭터 액션과 런타임 레벨 생성 시스템을 구현했습니다.",
-        "en": "Implemented character actions and runtime level generation for PoingPoing, a casual jumping game released through Crear."
+        "ko": "Unity로 Android와 iOS용 캐주얼 게임을 개발했습니다.",
+        "en": "I developed a casual game for Android and iOS using Unity."
       },
       "projects": [
         "PoingPoing · Android / iOS / Unity"
@@ -1301,11 +1302,22 @@
           "title": "PoingPoing · Android / iOS / Unity",
           "details": [
             {
-              "ko": "캐릭터 액션 메커니즘, 레벨·점프 디딤돌 생성과 아이템 스포너 개발.",
-              "en": "Developed character action mechanics, level and stepping-stone generation, and item spawners."
+              "ko": "캐릭터의 액션을 구현하고 게임 실행 중에 레벨과 발판을 생성하는 시스템과 아이템 스포너를 개발했습니다.",
+              "en": "Implemented character actions, runtime generation of levels and platforms, and item spawners."
             }
           ],
           "references": [
+            {
+              "url": "https://www.youtube.com/watch?v=vm-5yOiVC0c",
+              "publisher": "KOCCA WELCON · YouTube",
+              "label": {
+                "ko": "게임 소개 영상",
+                "en": "Game overview video"
+              },
+              "kind": "video",
+              "checkedAt": "2026-11-16",
+              "evidence": "https://welcon.kocca.kr/en/directory/content/poing-poing-jump-to-freedom--4360"
+            },
             {
               "url": "https://play.google.com/store/apps/details?id=com.rhplus.poing_poing",
               "publisher": "Google Play",
@@ -1328,17 +1340,6 @@
               "kind": "page",
               "checkedAt": "2026-11-29",
               "thumbnail": "./assets/projects/poingpoing-app-store-website.jpg"
-            },
-            {
-              "url": "https://www.youtube.com/watch?v=vm-5yOiVC0c",
-              "publisher": "KOCCA WELCON · YouTube",
-              "label": {
-                "ko": "게임 소개 영상",
-                "en": "Game overview video"
-              },
-              "kind": "video",
-              "checkedAt": "2026-11-16",
-              "evidence": "https://welcon.kocca.kr/en/directory/content/poing-poing-jump-to-freedom--4360"
             }
           ],
           "summary": {
@@ -1364,8 +1365,8 @@
         "en": "Seoul (May 2018–Apr 2019) · Edmonds, WA (Apr 2019–Sep 2022)"
       },
       "description": {
-        "ko": "RPG형 언어 학습 앱 Hello Ludi에서 NPC 대화 관리, 지식 그래프 연구와 멀티플레이 클라이언트를 개발했습니다.",
-        "en": "Developed NPC dialogue management, knowledge-graph research, and multiplayer client features for Hello Ludi, an RPG-based language-learning app."
+        "ko": "3D RPG 속 캐릭터와 대화하며 언어를 배우는 앱과 프로토타입을 개발했습니다.",
+        "en": "I developed an app and a prototype that let learners practice a language by talking to characters in a 3D RPG."
       },
       "projects": [
         "Hello Ludi · Android / Unity",
@@ -1401,8 +1402,8 @@
           "title": "Hello Ludi · Android / Unity",
           "details": [
             {
-              "ko": "NLU의 의도·개체 정보와 NPC 데이터에 따른 응답 규칙, 애니메이션·음성용 Timeline 재생 큐 구현.",
-              "en": "Implemented response rules using NLU intents/entities and NPC data, plus Timeline playback queues for animation and voice."
+              "ko": "자연어 이해(NLU)로 파악한 의도와 개체 정보에 NPC 데이터를 결합해 응답 규칙을 설계했습니다. 애니메이션과 음성 재생 순서를 관리하는 Timeline 큐를 구현했습니다.",
+              "en": "Implemented NPC response rules using intents and entities from natural language understanding (NLU) and NPC data. Built Timeline queues for animation and voice playback."
             },
             {
               "ko": "플레이어의 질문을 Neo4j Cypher 쿼리로 변환해 게임 세계 지식 그래프에서 답을 찾는 시스템을 연구·개발했습니다. 게임 지식의 범위를 벗어난 질문에는 Wikipedia 정보를 활용하도록 했습니다.",
@@ -1414,18 +1415,6 @@
             }
           ],
           "references": [
-            {
-              "url": "https://www.helloludi.com/",
-              "publisher": "Hello LUDI",
-              "label": {
-                "ko": "공식 사이트",
-                "en": "Official website"
-              },
-              "kind": "page",
-              "checkedAt": "2026-11-16",
-              "evidence": "https://www.archipin.com/helloludi/",
-              "thumbnail": "./assets/projects/hello-ludi-official-website.jpg"
-            },
             {
               "url": "https://www.youtube.com/watch?v=zE4gc01tmQQ",
               "publisher": "Archipin · YouTube",
@@ -1446,6 +1435,18 @@
               },
               "kind": "video",
               "checkedAt": "2026-11-29"
+            },
+            {
+              "url": "https://www.helloludi.com/",
+              "publisher": "Hello LUDI",
+              "label": {
+                "ko": "공식 사이트",
+                "en": "Official website"
+              },
+              "kind": "page",
+              "checkedAt": "2026-11-16",
+              "evidence": "https://www.archipin.com/helloludi/",
+              "thumbnail": "./assets/projects/hello-ludi-official-website.jpg"
             }
           ],
           "summary": {
@@ -1493,8 +1494,8 @@
         "en": "Redmond, Washington"
       },
       "description": {
-        "ko": "Magic Leap 2와 Unity로 매장의 디지털 트윈 클라이언트와 시선·손동작 기반 MR 인터랙션 프로토타입을 개발했습니다.",
-        "en": "Developed a retail digital-twin client and gaze/gesture MR interaction prototypes using Magic Leap 2 and Unity."
+        "ko": "Unity와 Magic Leap 2를 활용해 매장의 디지털 트윈과 혼합현실 인터랙션 프로토타입을 개발했습니다.",
+        "en": "I used Unity and Magic Leap 2 to develop a digital twin client for retail stores and a mixed reality interaction prototype."
       },
       "projects": [
         "Custom Digital Twin · Android / Magic Leap 2",
@@ -1526,17 +1527,17 @@
           "title": "Custom Digital Twin · Android / Magic Leap 2",
           "details": [
             {
-              "ko": "매장 설명 데이터로 공간을 생성하는 Unity 클라이언트 구성 요소와 사내 배포용 Unity 패키지 개발.",
+              "ko": "매장 설명 데이터를 읽어 공간을 생성하는 Unity 클라이언트 구성 요소를 개발하고 사내 배포용 패키지로 만들었습니다.",
               "en": "Developed Unity client components that create stores from description data and packaged them for company-wide use."
             },
             {
-              "ko": "zBufferOnly·VisualModel·Wireframe·Frontframe 렌더링 모드와 매장 정렬 마법사 구현.",
+              "ko": "zBufferOnly, VisualModel, Wireframe, Frontframe 렌더링 모드와 매장 정렬 마법사를 구현했습니다.",
               "en": "Implemented zBufferOnly, VisualModel, Wireframe, and Frontframe rendering modes and a store-alignment wizard."
             }
           ],
           "summary": {
-            "ko": "매장 설명 데이터를 바탕으로 3D 매장 공간을 재현하는 Magic Leap 2용 Unity 앱입니다.",
-            "en": "A Unity app for Magic Leap 2 that recreates a store in 3D from store description data."
+            "ko": "Magic Leap 2에서 매장을 3D로 재현하는 앱입니다.",
+            "en": "An app that recreates a retail store in 3D on Magic Leap 2."
           },
           "references": [
             {
@@ -1544,7 +1545,7 @@
               "publisher": "YouTube",
               "label": {
                 "ko": "회사 시설에서 Magic Leap 2 기기로 진행한 CDT 테스트.",
-                "en": "CDT test on the MagicLeap 2 device at the company facility."
+                "en": "CDT test on the Magic Leap 2 device at the company facility."
               },
               "kind": "video",
               "checkedAt": "2026-11-29"
@@ -1554,7 +1555,7 @@
               "publisher": "YouTube",
               "label": {
                 "ko": "회사 시설에서 Magic Leap 2 기기로 진행한 CDT 클라이언트 앱 테스트.",
-                "en": "CDT client app test on the MagicLeap 2 device at the company facility."
+                "en": "CDT client app test on the Magic Leap 2 device at the company facility."
               },
               "kind": "video",
               "checkedAt": "2026-11-29"
@@ -1566,7 +1567,7 @@
           "title": "Associate Backroom Interaction Prototype",
           "details": [
             {
-              "ko": "시선·머리 추적 UI, 주시점 안정화, Multi-Line Raycast 버튼 선택과 손가락 뼈 위치 기반 제스처 인식 구현.",
+              "ko": "시선과 머리 움직임을 추적하는 UI를 개발하고 주시점을 안정화했습니다. Multi-Line Raycast를 이용한 버튼 선택과 손가락 뼈 위치를 이용한 제스처 인식을 구현했습니다.",
               "en": "Built gaze/head-tracked UI, fixation stabilization, multi-line raycast button selection, and gesture recognition using finger-bone positions."
             }
           ],
@@ -1580,7 +1581,7 @@
               "publisher": "YouTube",
               "label": {
                 "ko": "Magic Leap 2에서 서로 가깝게 배치된 버튼 중 하나를 선택하기 위한 시선 추적 및 손동작 테스트.",
-                "en": "Performed eye tracking and hand gesture tests to select one of the closely positioned buttons on the MagicLeap 2 device."
+                "en": "Performed eye tracking and hand gesture tests to select one of the closely positioned buttons on the Magic Leap 2 device."
               },
               "kind": "video",
               "checkedAt": "2026-11-29"
@@ -1615,8 +1616,8 @@
       "en": "3rd place — “PhyX Rocks Contest”"
     },
     "description": {
-      "ko": "2007년 8월 15일 수상. Ageia/Nvidia 주최. PhysX 강체로 의상·머리카락·귀걸이·목걸이·치마의 움직임을 구현한 작업으로 수상.",
-      "en": "Awarded August 15, 2007. Sponsored by Ageia/Nvidia. Awarded for simulating costume, hair, earring, necklace, and skirt movement with PhysX rigid bodies."
+      "ko": "2007년 8월 15일, Ageia/Nvidia가 주최한 대회에서 PhysX 강체로 의상과 머리카락, 귀걸이, 목걸이, 치마의 움직임을 구현해 수상했습니다.",
+      "en": "August 15, 2007 · Sponsored by Ageia/Nvidia. I used PhysX rigid bodies to simulate the movement of clothing, hair, earrings, necklaces, and skirts."
     },
     "date": "2007-08-15"
   }
