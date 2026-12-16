@@ -201,6 +201,7 @@ body{overflow-wrap:anywhere}
     text-wrap: balance;
     margin-bottom: 10px;
   }
+  .project-engine { font-size: 14px; line-height: 1.5; margin: -4px 0 8px; color: var(--gold); }
   .project-summary { line-height: 1.6; margin-bottom: 12px; }
   .detail-header .career-period { font-size: 16px; line-height: 1.5; margin-bottom: 4px; }
   .detail-role, .career-location { line-height: 1.5; margin-bottom: 0; }
