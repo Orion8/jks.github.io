@@ -166,7 +166,19 @@
           "summary": {
             "ko": "아케이드 3D 레이싱 게임의 Windows 95 이식 프로젝트입니다.",
             "en": "The Windows 95 port of a 3D arcade racing game."
-          }
+          },
+          "references": [
+            {
+              "kind": "video",
+              "publisher": "YouTube",
+              "url": "https://www.youtube.com/watch?v=tfU3t4pHiQY",
+              "label": {
+                "ko": "Midnight Run 참고 영상",
+                "en": "Midnight Run reference video"
+              },
+              "checkedAt": "2026-12-06"
+            }
+          ]
         }
       ]
     },
