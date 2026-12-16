@@ -237,3 +237,13 @@ body{overflow-wrap:anywhere}
     .project-screenshot:not(:has(img[src$="-concept.jpg"])) { grid-column: 1 / -1; }
   }
 }
+
+/* Keep each platform group together and preserve legibility in small links. */
+.project-platform {
+  display: inline-block;
+  max-width: 100%;
+  font-size: max(0.5em, 12px);
+  line-height: 1.4;
+  letter-spacing: normal;
+  color: var(--muted);
+}
