@@ -186,3 +186,37 @@ body{overflow-wrap:anywhere}
   color: var(--gold);
   margin-top: 0.25rem;
 }
+
+/* Project pages keep the full title and readable body text at narrow widths. */
+.detail-page[data-project] {
+  .header { padding-block: 10px; }
+  .detail-content { padding-block: clamp(10px, 1.6vw, 24px) 28px; }
+  .back-link { margin-bottom: 8px; }
+  .detail-header { padding-bottom: 16px; }
+  .detail-header .eyebrow { margin-bottom: 6px; }
+  .detail-header h1 {
+    font-size: clamp(24px, 2.6vw, 32px);
+    line-height: 1.26;
+    letter-spacing: -0.03em;
+    text-wrap: balance;
+    margin-bottom: 10px;
+  }
+  .project-summary { line-height: 1.6; margin-bottom: 12px; }
+  .detail-header .career-period { font-size: 16px; line-height: 1.5; margin-bottom: 4px; }
+  .detail-role, .career-location { line-height: 1.5; margin-bottom: 0; }
+  .detail-header .company-logo { margin: 8px 0 0; }
+  .detail-section { padding: 18px 0 0; }
+  .detail-section h2, .project-resources h2 {
+    font-size: clamp(19px, 1.8vw, 21px);
+    line-height: 1.4;
+    margin-bottom: 8px;
+  }
+  .contributions { line-height: 1.65; margin-block: 0; }
+  .contributions li { padding-block: 0; }
+  .contributions li + li { margin-top: 8px; }
+  .project-screenshot { margin-top: 18px; }
+  .project-resources { margin-top: 0; padding-block: 20px; }
+  .reference-intro { margin-bottom: 10px; }
+  .detail-context { margin: 0; padding-block: 16px; }
+  .sibling-projects { margin: 16px 0 0; }
+}
