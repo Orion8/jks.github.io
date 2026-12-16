@@ -220,3 +220,19 @@ body{overflow-wrap:anywhere}
   .detail-context { margin: 0; padding-block: 16px; }
   .sibling-projects { margin: 16px 0 0; }
 }
+
+/* Keep paired Round 2 scenes and character art together. */
+.detail-page[data-project="round-2"] .detail-content {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 16px;
+  align-content: start;
+
+  > :not(.project-screenshot) { grid-column: 1 / -1; }
+  > .back-link { justify-self: start; }
+  .project-screenshot { width: 100%; }
+  .project-screenshot:has(img[src$="-concept.jpg"]) { max-width: 270px; justify-self: center; }
+  @media (max-width: 640px) {
+    .project-screenshot:not(:has(img[src$="-concept.jpg"])) { grid-column: 1 / -1; }
+  }
+}

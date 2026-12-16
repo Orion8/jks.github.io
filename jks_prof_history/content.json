@@ -603,7 +603,87 @@
             "ko": "캐릭터 간 대전과 물리 효과를 결합한 온라인 격투 게임입니다.",
             "en": "An online fighting game with character combat and physics effects."
           },
-          "titleKo": "Round 2 · 온라인 액션"
+          "titleKo": "Round 2 · 온라인 액션",
+          "screenshots": [
+            {
+              "path": "./assets/projects/round-2-indoor.jpg",
+              "width": 1024,
+              "height": 769,
+              "caption": {
+                "ko": "실내 대전 장면",
+                "en": "Indoor match"
+              },
+              "alt": {
+                "ko": "나무 상자 옆에서 세 캐릭터가 대전하는 화면",
+                "en": "Three characters fighting near wooden crates indoors."
+              }
+            },
+            {
+              "path": "./assets/projects/round-2-subway-entrance.jpg",
+              "width": 1029,
+              "height": 772,
+              "caption": {
+                "ko": "지하철역 입구에서의 대전",
+                "en": "Match at the subway entrance"
+              },
+              "alt": {
+                "ko": "지하철 14번 출구 표지판과 버스 정류장 앞에서 대전하는 캐릭터들",
+                "en": "Characters fighting by a bus stop and the subway Exit 14 sign."
+              }
+            },
+            {
+              "path": "./assets/projects/round-2-turnstiles.jpg",
+              "width": 1029,
+              "height": 772,
+              "caption": {
+                "ko": "지하철 개찰구 앞 대전",
+                "en": "Match by the subway turnstiles"
+              },
+              "alt": {
+                "ko": "지하철역 개찰구 앞에서 세 캐릭터가 맞붙는 화면",
+                "en": "Three characters facing off near the subway turnstiles."
+              }
+            },
+            {
+              "path": "./assets/projects/round-2-desks.jpg",
+              "width": 1022,
+              "height": 766,
+              "caption": {
+                "ko": "대전 중 책상과 의자가 튀어 오르는 장면",
+                "en": "Desks and chairs thrown into the air during a match"
+              },
+              "alt": {
+                "ko": "벽돌 건물 옆에서 캐릭터들이 맞붙으며 책상과 의자가 뒤엉키는 모습",
+                "en": "Desks and chairs tumbling around the characters beside a brick building."
+              }
+            },
+            {
+              "path": "./assets/projects/round-2-female-concept.jpg",
+              "width": 270,
+              "height": 373,
+              "caption": {
+                "ko": "여성 캐릭터 원화",
+                "en": "Female character concept art"
+              },
+              "alt": {
+                "ko": "베이지색 재킷과 주름치마를 입고 달리는 갈색 머리 캐릭터",
+                "en": "A brown-haired character running in a beige jacket and pleated skirt."
+              }
+            },
+            {
+              "path": "./assets/projects/round-2-male-concept.jpg",
+              "width": 270,
+              "height": 373,
+              "caption": {
+                "ko": "남성 캐릭터 원화",
+                "en": "Male character concept art"
+              },
+              "alt": {
+                "ko": "짙은 파란색 머리의 캐릭터가 한쪽 무릎을 들고 손바닥을 앞으로 내민 모습",
+                "en": "A dark blue-haired character with one knee raised and an open palm extended."
+              }
+            }
+          ]
         }
       ]
     },
