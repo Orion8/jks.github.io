@@ -247,3 +247,14 @@ body{overflow-wrap:anywhere}
   letter-spacing: normal;
   color: var(--muted);
 }
+
+.system-entry,.privacy-controls { display:flex; flex-wrap:wrap; gap:0 12px; justify-content:center; align-items:center; padding:0 16px; color:var(--muted); font-size:12px; }
+.system-entry { padding-bottom:16px; }
+.system-entry a { display:inline-flex; align-items:center; gap:5px; min-height:44px; }
+.system-entry a:hover,.privacy-controls button:hover { color:var(--gold); }
+.privacy-controls button,.privacy-sheet button { min-height:44px; padding:0 6px; background:none; border:0; cursor:pointer; color:inherit; text-decoration:underline; text-underline-offset:3px; }
+.privacy-sheet { max-width:min(32rem,92vw); color:var(--ink); background:var(--paper); padding:24px; border:1px solid var(--line); border-radius:12px; font-size:14px; line-height:1.65; }
+.privacy-sheet h2 { font-size:22px; }
+.privacy-sheet::backdrop { background:#172a2299; }
+.privacy-sheet button:disabled { opacity:.45; }
+.privacy-sheet button:last-child { float:right; }
